@@ -139,10 +139,11 @@ fun MainScreen(
             text = stringResource(R.string.brand_subtitle),
             style = MaterialTheme.typography.labelSmall.copy(
               fontWeight = FontWeight.Medium,
-              letterSpacing = 1.1.sp,
+              letterSpacing = 0.6.sp,
             ),
             color = TextSecondary,
             maxLines = 1,
+            modifier = Modifier.testTag("brand_subtitle_text"),
           )
         }
       }

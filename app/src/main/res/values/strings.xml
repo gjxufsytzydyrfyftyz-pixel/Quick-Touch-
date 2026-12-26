@@ -1,7 +1,6 @@
 <resources>
     <string name="app_name">QuickTouch Assist</string>
-    <string name="brand_subtitle">BY MONKEY GROUP</string>
-    <string name="made_by_monkey">Made by Monkey</string>
+    <string name="brand_subtitle">Made by Jaspreet</string>
     <string name="accessibility_service_label">QuickTouch Assist</string>
     <string name="accessibility_service_description">Provides global system actions (Lock Screen, Power Menu, Home) and quick floating controls from the QuickTouch Assist overlay.</string>
     <string name="notification_listener_label">QuickTouch Media Listener</string>
